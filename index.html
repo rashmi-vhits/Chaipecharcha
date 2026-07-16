@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>AI Pe Charcha — India's Practical AI Community | Community Launch</title>
+<title>AI Pe Charcha: India's Practical AI Community | Community Launch</title>
 <meta name="description" content="AI Pe Charcha — India's Practical AI Community. Where conversations become projects, learners become builders, and ideas become innovation. Discuss. Learn. Build. Together. Owned by Rashmi Singh, powered by Virtual Height IT Services Pvt. Ltd." />
 <link rel="icon" type="image/png" href="logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --cream:#fbf6ee;
@@ -55,7 +55,7 @@
   }
   nav.scrolled{box-shadow:0 6px 24px -16px rgba(33,23,17,.4)}
   .nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
-  .brand{display:flex;align-items:center;gap:12px;font-family:'Sora';font-weight:700;font-size:1.05rem}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Kalam';font-weight:700;font-size:1.5rem}
   .brand img{height:42px;width:42px;object-fit:contain;border-radius:10px;background:#fff;padding:3px;box-shadow:var(--shadow-sm)}
   .nav-links{display:flex;gap:30px;align-items:center}
   .nav-links a{font-size:.92rem;font-weight:500;color:var(--muted);transition:color .2s}
@@ -201,9 +201,12 @@
   .lead-card h3{font-size:1.55rem;margin-bottom:6px}
   .lead-card .sub{font-size:.98rem;color:var(--muted);margin-bottom:16px}
   .lead-card p{color:var(--muted);font-size:1rem}
-  .avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:'Sora';font-weight:700;font-size:1.4rem;color:#fff;margin-bottom:18px}
-  .a-rashmi{background:linear-gradient(135deg,var(--amber),#c0631a)}
-  .a-vh{background:linear-gradient(135deg,var(--teal),#0d6157)}
+  .avatar{width:110px;height:110px;border-radius:50%;overflow:hidden;margin-bottom:18px;box-shadow:var(--shadow-sm)}
+  .avatar img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
+  .a-photo{border:3px solid #fff;outline:2px solid rgba(224,138,30,.35)}
+  .a-photo img{object-position:center 12%}
+  .a-vh{background:#fff;border:1px solid var(--line);outline:2px solid rgba(18,133,119,.3)}
+  .a-vh img{object-fit:contain;object-position:center center;padding:12px}
 
   /* ---------- FOOTER ---------- */
   footer{background:var(--ink);color:var(--cream);padding:70px 0 34px}
@@ -214,6 +217,9 @@
   .foot-col h4{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);margin-bottom:18px;font-weight:700}
   .foot-col a,.foot-col span{display:flex;align-items:center;gap:10px;opacity:.75;font-size:.96rem;margin-bottom:12px;transition:opacity .2s,color .2s}
   .foot-col a:hover{opacity:1;color:var(--saffron)}
+  .news-copy{opacity:.66;font-size:.94rem;margin-bottom:16px;line-height:1.55}
+  .foot-col .news-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--amber),var(--amber-2));color:#fff;font-weight:600;font-size:.92rem;padding:12px 20px;border-radius:100px;opacity:1;box-shadow:0 10px 22px -10px rgba(224,138,30,.6);transition:transform .2s,box-shadow .2s}
+  .foot-col .news-btn:hover{transform:translateY(-3px);color:#fff;opacity:1;box-shadow:0 14px 28px -10px rgba(224,138,30,.75)}
   .socials{display:flex;gap:12px;margin-top:6px}
   .socials a{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.07);display:grid;place-items:center;transition:background .25s,transform .25s}
   .socials a:hover{background:var(--amber);transform:translateY(-3px)}
@@ -266,14 +272,14 @@
   <div class="hero-bg"><div class="blob a"></div><div class="blob b"></div></div>
   <div class="wrap hero-inner">
     <div class="hero-copy reveal">
-      <span class="launch-badge"><span class="pulse"></span>🚀 Community Launch — You're Invited</span>
+      <span class="launch-badge"><span class="pulse"></span> Community Launch — You're Invited</span>
       <h1>Where chai-time chats become <span class="g">real AI innovation.</span></h1>
       <div class="tag">Discuss. Learn. Build. Together.</div>
       <span class="positioning">🇮🇳 India's Practical AI Community</span>
       <p class="lead">Where conversations become projects, learners become builders, and ideas become innovation. Join a community that helps you go from AI consumer to AI creator.</p>
       <div class="cta-row">
         <a href="#register" class="btn btn-primary">Register for the Launch →</a>
-        <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha" class="btn btn-ghost">✉️ Have a query? Mail us</a>
+        <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha" class="btn btn-ghost"> Have a query? Mail us</a>
       </div>
     </div>
     <div class="hero-visual reveal">
@@ -399,8 +405,8 @@
     <p>Reserve your spot for the AI Pe Charcha community launch. Fill in the quick form and we'll send you all the details, event timings, and your welcome into the community.</p>
     <div class="cta-row">
       <!-- 🔗 REPLACE the href below with your Google Form link -->
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIj9ySOKjhgF7F0fB7hSub_2FUBuJ5CgVfXe78rMOcWoiDPw/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn btn-light">📝 Register via Google Form</a>
-      <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha%20Launch" class="btn btn-outline">✉️ Have a query? Mail us</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIj9ySOKjhgF7F0fB7hSub_2FUBuJ5CgVfXe78rMOcWoiDPw/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn btn-light">Register via Google Form</a>
+      <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha%20Launch" class="btn btn-outline"> Have a query? Mail us</a>
     </div>
     <p class="reg-note">Questions? Write to us at <a href="mailto:rashmi@aipecharcha.com">rashmi@aipecharcha.com</a></p>
   </div>
@@ -416,17 +422,17 @@
     </div>
     <div class="lead-grid">
       <div class="lead-card reveal">
-        <div class="avatar a-rashmi">RS</div>
-        <div class="lead-role">Owner &amp; Founder</div>
+        <div class="avatar a-photo"><img src="rashmi.png" alt="Rashmi Singh" /></div>
+
         <h3>Rashmi Singh</h3>
         <div class="sub">Founder, AI Pe Charcha</div>
         <p>Leading the vision to build India's most practical AI community — one conversation, one project, and one builder at a time.</p>
       </div>
       <div class="lead-card reveal">
-        <div class="avatar a-vh">VH</div>
-        <div class="lead-role">Co-owner &amp; Sponsor</div>
+        <div class="avatar a-vh"><img src="vh-logo.png" alt="Virtual Height IT Services" /></div>
+
         <h3>Virtual Height IT Services Pvt. Ltd.</h3>
-        <div class="sub">TECHNOLOGY PARTNER & SPONSOR</div>
+        <div class="sub">Technology Partner &amp; Sponsor</div>
         <p>Providing strategic sponsorship and operational support to help the community learn, build, and grow at scale.</p>
       </div>
     </div>
@@ -461,16 +467,14 @@
         <a href="#register">Join the Launch</a>
       </div>
       <div class="foot-col">
-        <h4>Connect</h4>
-        <a href="mailto:rashmi@aipecharcha.com">rashmi@aipecharcha.com</a>
-        <a href="https://www.instagram.com/rchaipecharcha/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.linkedin.com/company/aicharcha/" target="_blank" rel="noopener">LinkedIn</a>
-        <span>Powered by Virtual Height IT Services</span>
+        <h4>Newsletter</h4>
+        <p class="news-copy">Get practical AI tips, community updates &amp; event invites — straight to your inbox.</p>
+        <!-- 🔗 REPLACE the href below with your Google Form (newsletter) link -->
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd5Dr6X2Jg_gxH8bhQdhDu5VdiTY-9QElvuZBo-6YYov6EC6Q/viewform?usp=publish-editor" target="_blank" rel="noopener" class="news-btn">✉️ Subscribe to our newsletter →</a>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 AI Pe Charcha · Owned &amp; led by Rashmi Singh</span>
-      <span>Powered by Virtual Height IT Services Pvt. Ltd.</span>
+      <span>© 2026 AI Pe Charcha. All rights reserved.</span>
     </div>
   </div>
 </footer>
