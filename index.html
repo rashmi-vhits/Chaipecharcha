@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI Pe Charcha: India's Practical AI Community | Community Launch</title>
 <meta name="description" content="AI Pe Charcha: India's Practical AI Community. Where conversations become projects, learners become builders, and ideas become innovation. Discuss. Learn. Build. Together. Owned by Rashmi Singh, powered by Virtual Height IT Services Pvt. Ltd." />
+<meta name="theme-color" content="#211711" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="AI Pe Charcha: India's Practical AI Community" />
+<meta property="og:description" content="Where conversations become projects, learners become builders, and ideas become innovation. Discuss. Learn. Build. Together." />
+<meta property="og:image" content="logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI Pe Charcha: India's Practical AI Community" />
+<meta name="twitter:description" content="Where conversations become projects, learners become builders, and ideas become innovation." />
+<meta name="twitter:image" content="logo.png" />
 <link rel="icon" type="image/png" href="logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,7 +75,7 @@
     box-shadow:0 8px 20px -8px rgba(224,138,30,.6);transition:transform .2s,box-shadow .2s;
   }
   .nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px -8px rgba(224,138,30,.7)}
-  .menu-btn{display:none;background:none;border:0;cursor:pointer;font-size:1.5rem;color:var(--ink)}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;font-size:1.5rem;color:var(--ink);line-height:1;padding:6px}
 
   /* ---------- HERO ---------- */
   .hero{position:relative;padding:64px 0 90px;overflow:hidden}
@@ -90,6 +99,7 @@
   .positioning{display:inline-block;font-size:.82rem;font-weight:600;color:var(--teal);background:rgba(18,133,119,.1);padding:5px 14px;border-radius:100px;margin-bottom:28px}
   .cta-row{display:flex;gap:14px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;gap:9px;padding:15px 26px;border-radius:100px;font-weight:600;font-size:1rem;cursor:pointer;transition:transform .2s,box-shadow .2s;border:0}
+  .btn svg,.news-btn svg{width:17px;height:17px;flex-shrink:0}
   .btn-primary{background:linear-gradient(135deg,var(--amber),var(--amber-2));color:#fff;box-shadow:0 12px 28px -10px rgba(224,138,30,.65)}
   .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 34px -10px rgba(224,138,30,.75)}
   .btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:var(--shadow-sm)}
@@ -108,7 +118,11 @@
   .chip .dot{width:8px;height:8px;border-radius:50%}
 
   /* ---------- MARQUEE ---------- */
-  .marquee{background:var(--espresso);color:var(--cream);padding:20px 0;overflow:hidden;white-space:nowrap}
+  .marquee{
+    background:var(--espresso);color:var(--cream);padding:20px 0;overflow:hidden;white-space:nowrap;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  }
   .marquee-track{display:inline-flex;gap:40px;animation:scroll 26s linear infinite}
   .marquee span{font-family:'Sora';font-weight:600;font-size:1.05rem;display:inline-flex;align-items:center;gap:40px;opacity:.92}
   .marquee span::after{content:'✺';color:var(--saffron);font-size:.9rem}
@@ -131,6 +145,7 @@
   .vm-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
   .vm-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,var(--amber),var(--teal))}
   .vm-icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:20px}
+  .vm-icon svg{width:26px;height:26px}
   .vm-card h3{font-size:1.4rem;margin-bottom:12px}
   .vm-card p{color:var(--muted);font-size:1.03rem}
 
@@ -143,6 +158,7 @@
   }
   .card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:transparent}
   .card .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px;background:linear-gradient(135deg,#fdeccb,#fbdfa8);color:var(--amber)}
+  .card .ic svg{width:24px;height:24px}
   .card:nth-child(3n+2) .ic{background:linear-gradient(135deg,#d3f0eb,#b3e6dd);color:var(--teal)}
   .card:nth-child(3n) .ic{background:linear-gradient(135deg,#f6dfc7,#f0cba3);color:#c0631a}
   .card h3{font-size:1.18rem;margin-bottom:9px}
@@ -162,9 +178,30 @@
   .aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .aud{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:var(--shadow-sm);transition:transform .3s,border-color .3s}
   .aud:hover{transform:translateY(-5px);border-color:var(--amber)}
-  .aud .emoji{font-size:1.9rem}
+  .aud-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex-shrink:0;background:linear-gradient(135deg,#fdeccb,#fbdfa8);color:var(--amber)}
+  .aud-icon svg{width:23px;height:23px}
+  .aud:nth-child(3n+2) .aud-icon{background:linear-gradient(135deg,#d3f0eb,#b3e6dd);color:var(--teal)}
+  .aud:nth-child(3n) .aud-icon{background:linear-gradient(135deg,#f6dfc7,#f0cba3);color:#c0631a}
   .aud h4{font-size:1.08rem}
   .aud p{font-size:.86rem;color:var(--muted)}
+
+  /* Recently joined members — scrolling marquee */
+  .members-marquee{
+    background:var(--espresso);margin-top:44px;padding:28px 0;overflow:hidden;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+  }
+  .members-track{display:inline-flex;gap:26px;white-space:nowrap;animation:membersScroll 60s linear infinite}
+  .members-track:hover{animation-play-state:paused}
+  @keyframes membersScroll{to{transform:translateX(-50%)}}
+  .member-pill{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:100px;padding:8px 22px 8px 8px;flex-shrink:0;transition:background .25s,border-color .25s}
+  .member-pill:hover{background:rgba(244,185,66,.12);border-color:rgba(244,185,66,.3)}
+  .member-avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;overflow:hidden;font-family:'Sora';font-weight:700;font-size:.85rem;color:#fff;flex-shrink:0}
+  .member-avatar img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .member-pill .m-info{display:flex;flex-direction:column;gap:2px;text-align:left}
+  .member-pill h4{font-size:.94rem;font-weight:600;color:var(--cream)}
+  .member-pill .badge{font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--saffron)}
+  .members-note{text-align:center;color:var(--muted);font-size:.92rem;margin-top:20px}
 
   /* Values */
   .values{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
@@ -224,7 +261,7 @@
   .socials a{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.07);display:grid;place-items:center;transition:background .25s,transform .25s}
   .socials a:hover{background:var(--amber);transform:translateY(-3px)}
   .socials svg{width:20px;height:20px;fill:var(--cream)}
-  .foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:26px;font-size:.86rem;opacity:.6}
+  .foot-bottom{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px;padding-top:26px;font-size:.86rem;opacity:.6;text-align:center}
 
   /* reveal */
   .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
@@ -232,7 +269,18 @@
 
   /* ---------- RESPONSIVE ---------- */
   @media(max-width:900px){
-    .nav-links{display:none}
+    .nav-links{
+      display:flex;flex-direction:column;align-items:stretch;gap:0;
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--cream);border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+      padding:6px 24px 18px;
+      max-height:0;overflow:hidden;opacity:0;
+      transition:max-height .3s ease,opacity .25s ease,padding .3s ease;
+    }
+    .nav-links.open{max-height:400px;opacity:1;padding:14px 24px 22px}
+    .nav-links a{padding:13px 2px;border-bottom:1px solid var(--line);width:100%}
+    .nav-links a:last-of-type{border-bottom:0}
+    .nav-cta{text-align:center;justify-content:center;margin-top:12px}
     .menu-btn{display:block}
     .hero-inner{grid-template-columns:1fr;gap:40px;text-align:center}
     .hero .cta-row,.positioning{justify-content:center}
@@ -241,12 +289,14 @@
     .phil-grid{grid-template-columns:1fr 1fr}
     .foot-top{grid-template-columns:1fr}
     .chip{display:none}
+    .members-grid{grid-template-columns:repeat(3,1fr)}
   }
   @media(max-width:560px){
     .cards{grid-template-columns:1fr}
     .phil-grid{grid-template-columns:1fr}
     section{padding:64px 0}
     .btn{width:100%;justify-content:center}
+    .members-grid{grid-template-columns:repeat(2,1fr)}
   }
 </style>
 </head>
@@ -256,14 +306,15 @@
 <nav id="nav">
   <div class="wrap nav-inner">
     <a href="#top" class="brand"><img src="logo.png" alt="AI Pe Charcha logo" />AI Pe Charcha</a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
       <a href="#offer">What We Offer</a>
       <a href="#audience">Who It's For</a>
+      <a href="#members">Members</a>
       <a href="#team">Leadership</a>
       <a href="#register" class="nav-cta">Join the Launch</a>
     </div>
-    <button class="menu-btn" onclick="document.querySelector('.nav-links').style.display= (document.querySelector('.nav-links').style.display==='flex'?'none':'flex')">☰</button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">☰</button>
   </div>
 </nav>
 
@@ -279,7 +330,7 @@
       <p class="lead">Where conversations become projects, learners become builders, and ideas become innovation. Join a community that helps you go from AI consumer to AI creator.</p>
       <div class="cta-row">
         <a href="#register" class="btn btn-primary">Register for the Launch →</a>
-        <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha" class="btn btn-ghost"> Have a query? Mail us</a>
+        <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg> Have a query? Mail us</a>
       </div>
     </div>
     <div class="hero-visual reveal">
@@ -293,7 +344,7 @@
 <!-- MARQUEE -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Practical Learning<span></span></span><span>Collaboration</span><span>Innovation</span><span>Knowledge Sharing</span><span>Responsible AI</span><span>Community-Driven</span><span>Continuous Growth</span>
+    <span>Practical Learning</span><span>Collaboration</span><span>Innovation</span><span>Knowledge Sharing</span><span>Responsible AI</span><span>Community-Driven</span><span>Continuous Growth</span>
     <span>Practical Learning</span><span>Collaboration</span><span>Innovation</span><span>Knowledge Sharing</span><span>Responsible AI</span><span>Community-Driven</span><span>Continuous Growth</span>
   </div>
 </div>
@@ -308,12 +359,12 @@
     </div>
     <div class="vm-grid">
       <div class="vm-card reveal">
-        <div class="vm-icon" style="background:linear-gradient(135deg,#fdeccb,#fbdfa8);color:var(--amber)">🌏</div>
+        <div class="vm-icon" style="background:linear-gradient(135deg,#fdeccb,#fbdfa8);color:var(--amber)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.7 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.7-3.8-9s1.3-6.5 3.8-9z"/></svg></div>
         <h3>Our Vision</h3>
         <p>To become India's most practical AI community — empowering people to transform from AI consumers into AI creators through conversations, collaboration, and hands-on innovation.</p>
       </div>
       <div class="vm-card reveal">
-        <div class="vm-icon" style="background:linear-gradient(135deg,#d3f0eb,#b3e6dd);color:var(--teal)">🎯</div>
+        <div class="vm-icon" style="background:linear-gradient(135deg,#d3f0eb,#b3e6dd);color:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.2"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg></div>
         <h3>Our Mission</h3>
         <p>To make AI education accessible, practical, and community-driven — helping students, professionals, educators, and entrepreneurs learn, build, and innovate together.</p>
       </div>
@@ -330,12 +381,12 @@
       <p>Our unique value proposition: practical AI learning, collaborative building, mentorship, networking, and real-world implementation — all in one community.</p>
     </div>
     <div class="cards">
-      <div class="card reveal"><div class="ic">💬</div><h3>Meaningful Conversations</h3><p>AI discussed, understood, and applied through real conversations that turn curiosity into clarity.</p></div>
-      <div class="card reveal"><div class="ic">🛠️</div><h3>Hands-On Building</h3><p>Collaborative projects where you build something meaningful, not just talk about it.</p></div>
-      <div class="card reveal"><div class="ic">🧭</div><h3>Mentorship</h3><p>Guidance from people who've done it — so you learn faster and build with confidence.</p></div>
-      <div class="card reveal"><div class="ic">🤝</div><h3>Networking</h3><p>Connect with like-minded students, developers, professionals, educators, and founders.</p></div>
-      <div class="card reveal"><div class="ic">⚙️</div><h3>Real-World Implementation</h3><p>Solve real problems and apply AI where it actually matters — in the world outside the classroom.</p></div>
-      <div class="card reveal"><div class="ic">🌱</div><h3>Continuous Growth</h3><p>An inclusive space built for responsible AI and lifelong learning — grow through collaboration.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-4.5 7.5L8 21l1-4a8.5 8.5 0 1112-5.5z"/></svg></div><h3>Meaningful Conversations</h3><p>AI discussed, understood, and applied through real conversations that turn curiosity into clarity.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div><h3>Hands-On Building</h3><p>Collaborative projects where you build something meaningful, not just talk about it.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2.1 6.1-6.1 2.1 2.1-6.1 6.1-2.1z"/></svg></div><h3>Mentorship</h3><p>Guidance from people who've done it — so you learn faster and build with confidence.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div><h3>Networking</h3><p>Connect with like-minded students, developers, professionals, educators, and founders.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></div><h3>Real-World Implementation</h3><p>Solve real problems and apply AI where it actually matters — in the world outside the classroom.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6l-9.5 9.5-5-5L1 18"/><path d="M17 6h6v6"/></svg></div><h3>Continuous Growth</h3><p>An inclusive space built for responsible AI and lifelong learning — grow through collaboration.</p></div>
     </div>
   </div>
 </section>
@@ -367,12 +418,12 @@
       <p>Whether you're just starting out or already shipping — there's a seat for you at the table.</p>
     </div>
     <div class="aud-grid">
-      <div class="aud reveal"><span class="emoji">🎓</span><div><h4>Students</h4><p>Learn practical AI early</p></div></div>
-      <div class="aud reveal"><span class="emoji">👩‍💻</span><div><h4>Developers</h4><p>Build & ship real projects</p></div></div>
-      <div class="aud reveal"><span class="emoji">💼</span><div><h4>Professionals</h4><p>Apply AI at work</p></div></div>
-      <div class="aud reveal"><span class="emoji">📚</span><div><h4>Educators</h4><p>Teach & mentor with AI</p></div></div>
-      <div class="aud reveal"><span class="emoji">🚀</span><div><h4>Entrepreneurs</h4><p>Turn ideas into ventures</p></div></div>
-      <div class="aud reveal"><span class="emoji">✨</span><div><h4>AI Enthusiasts</h4><p>Explore, discuss & grow</p></div></div>
+      <div class="aud reveal"><div class="aud-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"/><path d="M22 10v6"/></svg></div><div><h4>Students</h4><p>Learn practical AI early</p></div></div>
+      <div class="aud reveal"><div class="aud-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><div><h4>Developers</h4><p>Build & ship real projects</p></div></div>
+      <div class="aud reveal"><div class="aud-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div><div><h4>Professionals</h4><p>Apply AI at work</p></div></div>
+      <div class="aud reveal"><div class="aud-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div><div><h4>Educators</h4><p>Teach & mentor with AI</p></div></div>
+      <div class="aud reveal"><div class="aud-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2.4 2 3.8 5 3.8 8.3 0 1.9-.9 4.2-1.6 5.7H9.8c-.7-1.5-1.6-3.8-1.6-5.7 0-3.3 1.4-6.3 3.8-8.3z"/><path d="M9 14.5l-2.5 4.5 3.3-1.6"/><path d="M15 14.5l2.5 4.5-3.3-1.6"/><circle cx="12" cy="10.5" r="1.5"/></svg></div><div><h4>Entrepreneurs</h4><p>Turn ideas into ventures</p></div></div>
+      <div class="aud reveal"><div class="aud-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/></svg></div><div><h4>AI Enthusiasts</h4><p>Explore, discuss & grow</p></div></div>
     </div>
   </div>
 </section>
@@ -396,17 +447,32 @@
   </div>
 </section>
 
+<!-- RECENTLY JOINED MEMBERS -->
+<section id="members">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow">Fresh Faces</div>
+      <h2>Recently joined members.</h2>
+      <p>A warm welcome to the newest builders, learners, and thinkers in the AI Pe Charcha community.</p>
+    </div>
+    <p class="members-note" id="membersNote" style="display:none"></p>
+  </div>
+  <div class="members-marquee" aria-label="Recently joined members">
+    <div class="members-track" id="membersTrack"></div>
+  </div>
+</section>
+
 <!-- REGISTER / LAUNCH -->
 <section class="register" id="register">
   <div class="blob r1"></div><div class="blob r2"></div>
   <div class="wrap reg-inner reveal">
-    <span class="launch-badge"><span class="pulse"></span>🎉 The Community Is Launching</span>
+    <span class="launch-badge"><span class="pulse"></span>The Community Is Launching</span>
     <h2>Be part of the <span class="g">very first Charcha.</span></h2>
     <p>Reserve your spot for the AI Pe Charcha community launch. Fill in the quick form and we'll send you all the details, event timings, and your welcome into the community.</p>
     <div class="cta-row">
       <!-- 🔗 REPLACE the href below with your Google Form link -->
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIj9ySOKjhgF7F0fB7hSub_2FUBuJ5CgVfXe78rMOcWoiDPw/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn btn-light">Register via Google Form</a>
-      <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha%20Launch" class="btn btn-outline"> Have a query? Mail us</a>
+      <a href="mailto:rashmi@aipecharcha.com?subject=Query%20about%20AI%20Pe%20Charcha%20Launch" class="btn btn-outline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg> Have a query? Mail us</a>
     </div>
     <p class="reg-note">Questions? Write to us at <a href="mailto:rashmi@aipecharcha.com">rashmi@aipecharcha.com</a></p>
   </div>
@@ -470,7 +536,7 @@
         <h4>Newsletter</h4>
         <p class="news-copy">Get practical AI tips, community updates &amp; event invites — straight to your inbox.</p>
         <!-- 🔗 REPLACE the href below with your Google Form (newsletter) link -->
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd5Dr6X2Jg_gxH8bhQdhDu5VdiTY-9QElvuZBo-6YYov6EC6Q/viewform?usp=publish-editor" target="_blank" rel="noopener" class="news-btn">✉️ Subscribe to our newsletter →</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd5Dr6X2Jg_gxH8bhQdhDu5VdiTY-9QElvuZBo-6YYov6EC6Q/viewform?usp=publish-editor" target="_blank" rel="noopener" class="news-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg> Subscribe to our newsletter →</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -479,13 +545,72 @@
   </div>
 </footer>
 
+<script src="members.js"></script>
 <script>
   // nav shadow on scroll
   const nav=document.getElementById('nav');
   addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10));
+
+  // mobile menu toggle
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  function setMenu(open){
+    navLinks.classList.toggle('open',open);
+    menuBtn.setAttribute('aria-expanded',String(open));
+    menuBtn.textContent=open?'✕':'☰';
+  }
+  menuBtn.addEventListener('click',()=>setMenu(!navLinks.classList.contains('open')));
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
   // scroll reveal
   const io=new IntersectionObserver((es)=>{es.forEach((e,i)=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4*70)+'ms';io.observe(el)});
+
+  // ---------- RECENTLY JOINED MEMBERS (driven by members.js -> window.MEMBERS) ----------
+  const AVATAR_COLORS=['#e08a1e','#128577','#f4b942','#16a394','#c0631a'];
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  function initials(name){
+    const parts=String(name).trim().split(/\s+/);
+    return ((parts[0]?.[0]||'')+(parts[1]?.[0]||'')).toUpperCase();
+  }
+  function memberPill(m,i,hidden){
+    const avatarStyle=m.photo?'':`background:${AVATAR_COLORS[i%AVATAR_COLORS.length]}`;
+    const avatarInner=m.photo?`<img src="${escapeHtml(m.photo)}" alt="${escapeHtml(m.name)}" loading="lazy" />`:initials(m.name);
+    return `<div class="member-pill"${hidden?' aria-hidden="true"':''}>
+      <div class="member-avatar" style="${avatarStyle}">${avatarInner}</div>
+      <div class="m-info">
+        <h4>${escapeHtml(m.name)}</h4>
+        <div class="badge">${escapeHtml(m.role||'New Member')}</div>
+      </div>
+    </div>`;
+  }
+  function renderMembers(members){
+    const track=document.getElementById('membersTrack');
+    // render the list twice back-to-back so translateX(-50%) loops seamlessly;
+    // the second copy is aria-hidden so screen readers don't hear every name twice
+    const html=members.map((m,i)=>memberPill(m,i,false)).join('')
+      +members.map((m,i)=>memberPill(m,i,true)).join('');
+    track.innerHTML=html;
+    // if a photo fails to load, fall back to an initials avatar instead of a broken image icon
+    track.querySelectorAll('.member-avatar img').forEach(img=>{
+      img.addEventListener('error',function(){
+        const wrap=this.parentElement;
+        const idx=Array.from(track.querySelectorAll('.member-avatar')).indexOf(wrap)%members.length;
+        wrap.style.background=AVATAR_COLORS[idx%AVATAR_COLORS.length];
+        wrap.textContent=initials(members[idx].name);
+      },{once:true});
+    });
+  }
+  const members=window.MEMBERS||[];
+  if(members.length){
+    renderMembers(members);
+  }else{
+    document.querySelector('.members-marquee').style.display='none';
+    const note=document.getElementById('membersNote');
+    note.style.display='block';
+    note.textContent='Add members to members.js to populate this section.';
+  }
 </script>
 </body>
 </html>
