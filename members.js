@@ -17,5 +17,6 @@ window.MEMBERS = [
   { name: "Rudra Bhandari", photo: "rudra.jpeg", role: "New Member" },
   { name: "Nilesh Naykar", photo: "nilesh.jpeg", role: "New Member" },
   { name: "Vasundhara Verman", photo: "vasundhara.png", role: "New Member" },
-  { name: "Ankit Ishvarbhai Patel", photo: "ankit.png", role: "New Member" }
+  { name: "Ankit Ishvarbhai Patel", photo: "ankit.png", role: "New Member" },
+  { name: "Barot Viraj Narendra kumar", photo: "viraj.jpeg", role: "New Member" }
 ];
